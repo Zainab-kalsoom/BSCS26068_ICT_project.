@@ -15,6 +15,7 @@ Task 7: Uploaded the PDF, chunked it (500/50) and stored it in Pinecone index bs
  Runtime kept disconnecting on T4 GPU and the upload got interrupted.that is why switched to CPU and re-ran the cells.
 
 Task 8: Wrote my own system prompt in section 4 using the 4 ingredients (role, context, rules, format).
+System prompt: You are a friendly teaching Assistant for the book Grokking Deep Learning. Your job is to answer questions regarding Grokking Deep Learning but only from the PDF context. The answers should strictly be only from the book no out or prior knowledge. If the answer isn't in the pdf then state, "I couldn't find this in the book". Keep the format short, bullet points, concise and friendly tone.
 
 Task 9: Created two more indexes: bscs26068-chunk200 (200/20, 3288 chunks) and bscs26068-chunk1000 (1000/100, 638 chunks).
 Problem: Cloudflare 429 error (daily free limit used). Fix: created a new Cloudflare account and used its ID and token.
