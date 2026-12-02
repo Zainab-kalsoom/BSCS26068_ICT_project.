@@ -1,0 +1,31 @@
+Task 1: Created GitHub repository bscs26068_ICT_project with a README.
+
+Task 2: Created api_keys.txt to store all keys (never uploaded).
+
+Task 3: Created a Groq account and API key.
+
+Task 4: Created a Pinecone account and copied the API key.
+
+Task 5: Created a Cloudflare account, got the Account ID and Workers AI token, selected @cf/baai/bge-large-en-v1.5 (1024 dimensions).
+
+Task 6: Uploaded the notebook to Colab, renamed it bscs26068_ICT_Lab13, and filled in all keys and index names.
+ Pasted keys gave "unterminated string literal". so had to moved the closing quote back onto the same line.
+
+Task 7: Uploaded the PDF, chunked it (500/50) and stored it in Pinecone index bscs26068-chunk500. Result: 1253 chunks.
+ Runtime kept disconnecting on T4 GPU and the upload got interrupted.that is why switched to CPU and re-ran the cells.
+
+Task 8: Wrote my own system prompt in section 4 using the 4 ingredients (role, context, rules, format).
+
+Task 9: Created two more indexes: bscs26068-chunk200 (200/20, 3288 chunks) and bscs26068-chunk1000 (1000/100, 638 chunks).
+Problem: Cloudflare 429 error (daily free limit used). Fix: created a new Cloudflare account and used its ID and token.
+
+Task 10: Tested all 3 indexes with the same question: "Why do neural networks need activation function?"
+Problem: 429 again and the Gradio link gave 504 timeout. Fix: new Cloudflare account, and launched the chat inside Colab.
+Result: 500 gave the best answer, 200 could not find it, 1000 was too narrow.
+
+Task 11: Replaced all 4 keys with placeholders, removed test cells, cleared outputs and downloaded the notebook.
+Problem: An old error output showed a key. Fix: cleared all outputs.
+
+Task 12: Wrote this log file.
+
+Task 13: Uploaded the notebook, report PDF and log to GitHub.
